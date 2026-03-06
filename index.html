@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Property Aster Navbar</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+/* Exact navbar background */
+.navbar-bg{
+background:#FFFEFC;
+}
+
+/* Navbar height similar to original */
+.navbar-height{
+height:72px;
+}
+
+/* Menu links */
+.nav-link{
+font-size:15px;
+color:#5b5b5b;
+font-weight:500;
+}
+
+.nav-link:hover{
+color:#111;
+}
+
+/* CTA Button */
+.demo-btn{
+background:#1FA8D8;
+padding:10px 20px;
+border-radius:10px;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+.demo-btn:hover{
+background:#168db7;
+}
+
+/* Mobile Menu */
+
+.mobile-menu{
+display:none;
+}
+
+.mobile-menu.active{
+display:flex;
+}
+
+</style>
+
+</head>
+
+
+<body class="bg-white">
+
+<!-- NAVBAR 1 -->
+
+<nav class="navbar-bg border-b border-gray-100">
+
+<div class="max-w-[1280px] mx-auto pl-0 pr-4 lg:px-6">
+    
+<div class="flex items-center justify-between navbar-height">
+
+<!-- Logo -->
+<div class="flex items-center -ml-2 lg:ml-0">
+    <img src="logo1.png" class="h-20 w-auto object-contain">
+</div>
+
+<!-- Center Menu -->
+<div class="hidden lg:flex items-center gap-10">
+
+<a href="#" class="nav-link">Products</a>
+<a href="#" class="nav-link">Solutions</a>
+<a href="#" class="nav-link">Pricing</a>
+<a href="#" class="nav-link">Resources</a>
+<a href="#" class="nav-link">About</a>
+<a href="#" class="nav-link">Contact</a>
+
+</div>
+
+
+<!-- Right Side -->
+<div class="hidden lg:flex items-center gap-6">
+
+<a href="#" class="nav-link">Login</a>
+
+<a href="#" class="demo-btn">
+Book a Demo
+</a>
+
+</div>
+
+
+<!-- Mobile Menu Button -->
+<button
+class="lg:hidden text-2xl"
+onclick="toggleMenu()"
+>
+☰
+</button>
+
+</div>
+
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="mobile-menu flex-col gap-4 pb-6 pt-4">
+
+<a href="#" class="nav-link">Products</a>
+<a href="#" class="nav-link">Solutions</a>
+<a href="#" class="nav-link">Pricing</a>
+<a href="#" class="nav-link">Resources</a>
+<a href="#" class="nav-link">About</a>
+<a href="#" class="nav-link">Contact</a>
+<a href="#" class="nav-link">Login</a>
+
+<a href="#" class="demo-btn w-max">
+Book a Demo
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<section class="py-24 text-center">
+
+<h1 class="text-3xl font-semibold">
+</h1>
+
+<p class="text-gray-500 mt-3">
+</p>
+
+</section>
+
+
+
+<!-- NAVBAR 2 -->
+
+<nav class="navbar-bg border-b border-gray-100">
+
+<div class="max-w-[1280px] mx-auto pl-0 pr-4 lg:px-6">
+    
+<div class="flex items-center justify-between navbar-height">
+
+<!-- Logo -->
+<div class="flex items-center -ml-2 lg:ml-0">
+    <img src="logo2.png" class="h-20 w-auto object-contain">
+</div>
+
+
+<!-- Center Menu -->
+<div class="hidden lg:flex items-center gap-10">
+
+<a href="#" class="nav-link">Products</a>
+<a href="#" class="nav-link">Solutions</a>
+<a href="#" class="nav-link">Pricing</a>
+<a href="#" class="nav-link">Resources</a>
+<a href="#" class="nav-link">About</a>
+<a href="#" class="nav-link">Contact</a>
+
+</div>
+
+
+<!-- Right Side -->
+<div class="hidden lg:flex items-center gap-6">
+
+<a href="#" class="nav-link">Login</a>
+
+<a href="#" class="demo-btn">
+Book a Demo
+</a>
+
+</div>
+
+
+<!-- Mobile Menu Button -->
+<button
+class="lg:hidden text-2xl"
+onclick="toggleMenu()"
+>
+☰
+</button>
+
+</div>
+
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="mobile-menu flex-col gap-4 pb-6 pt-4">
+
+<a href="#" class="nav-link">Products</a>
+<a href="#" class="nav-link">Solutions</a>
+<a href="#" class="nav-link">Pricing</a>
+<a href="#" class="nav-link">Resources</a>
+<a href="#" class="nav-link">About</a>
+<a href="#" class="nav-link">Contact</a>
+<a href="#" class="nav-link">Login</a>
+
+<a href="#" class="demo-btn w-max">
+Book a Demo
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<section class="py-24 text-center">
+
+<h1 class="text-3xl font-semibold">
+</h1>
+
+<p class="text-gray-500 mt-3">
+</p>
+
+</section>
+
+<!-- NAVBAR 3 -->
+
+<nav class="navbar-bg border-b border-gray-100">
+
+<div class="max-w-[1280px] mx-auto pl-0 pr-4 lg:px-6">
+    
+<div class="flex items-center justify-between navbar-height">
+
+<!-- Logo -->
+<div class="flex items-center -ml-2 lg:ml-0">
+    <img src="logo3.png" class="h-20 w-auto object-contain">
+</div>
+
+
+<!-- Center Menu -->
+<div class="hidden lg:flex items-center gap-10">
+
+<a href="#" class="nav-link">Products</a>
+<a href="#" class="nav-link">Solutions</a>
+<a href="#" class="nav-link">Pricing</a>
+<a href="#" class="nav-link">Resources</a>
+<a href="#" class="nav-link">About</a>
+<a href="#" class="nav-link">Contact</a>
+
+</div>
+
+
+<!-- Right Side -->
+<div class="hidden lg:flex items-center gap-6">
+
+<a href="#" class="nav-link">Login</a>
+
+<a href="#" class="demo-btn">
+Book a Demo
+</a>
+
+</div>
+
+
+<!-- Mobile Menu Button -->
+<button
+class="lg:hidden text-2xl"
+onclick="toggleMenu()"
+>
+☰
+</button>
+
+</div>
+
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="mobile-menu flex-col gap-4 pb-6 pt-4">
+
+<a href="#" class="nav-link">Products</a>
+<a href="#" class="nav-link">Solutions</a>
+<a href="#" class="nav-link">Pricing</a>
+<a href="#" class="nav-link">Resources</a>
+<a href="#" class="nav-link">About</a>
+<a href="#" class="nav-link">Contact</a>
+<a href="#" class="nav-link">Login</a>
+
+<a href="#" class="demo-btn w-max">
+Book a Demo
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<script>
+
+function toggleMenu(){
+document.getElementById("mobileMenu").classList.toggle("active")
+}
+
+</script>
+
+</body>
